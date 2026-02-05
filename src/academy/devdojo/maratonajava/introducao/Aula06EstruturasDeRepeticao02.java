@@ -1,0 +1,14 @@
+package academy.devdojo.maratonajava.introducao;
+
+public class Aula06EstruturasDeRepeticao02 {
+    public static void main(String[] args) {
+        // Imprima todos os números pares de 0 até 1000000
+        int numero;
+        int numeroLimite = 1000000;
+        for (numero = 0;numero <= numeroLimite; numero++){
+            if (numero%2==0){
+                System.out.println(numero);
+            }
+        }
+    }
+}
